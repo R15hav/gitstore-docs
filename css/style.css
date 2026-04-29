@@ -1433,7 +1433,7 @@ details.px-faq-item summary:hover { color: var(--px-green); background: rgba(0,2
    ================================================================ */
 @media (min-width: 600px) {
   .px-features-grid { grid-template-columns: repeat(2, 1fr); }
-  .px-stats-inner   { grid-template-columns: repeat(4, 1fr); }
+  .px-stats-inner   { grid-template-columns: repeat(5, 1fr); }
   .px-steps         { grid-template-columns: repeat(2, 1fr); }
   .px-demo-results  { grid-template-columns: repeat(3, 1fr); }
 }

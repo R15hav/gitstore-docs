@@ -305,6 +305,52 @@
   }
 
   /* ================================================================
+     12. UNIQUE VISITOR COUNTER
+     Uses countapi.xyz (free, no account needed).
+     - localStorage flag ensures we only increment once per browser.
+     - First-ever visit  → /hit  (increments + returns new total)
+     - Return visits     → /get  (read-only, returns current total)
+     Displays an animated count in #stat-visitors.
+     ================================================================ */
+  function initVisitorCounter() {
+    const el = document.getElementById('stat-visitors');
+    if (!el) return;
+
+    const NS   = 'r15hav-gitstore-docs';   // namespace — must be unique to your site
+    const KEY  = 'visitors';
+    const BASE = 'https://api.countapi.xyz';
+    const FLAG = 'gs_visited';             // localStorage key
+
+    const show = (n) => {
+      const num = parseInt(n, 10);
+      if (!isNaN(num) && num > 0) {
+        animateCounter(el, num, '', 1200);
+      } else {
+        el.textContent = '—';
+      }
+    };
+
+    const alreadyVisited = localStorage.getItem(FLAG);
+
+    if (!alreadyVisited) {
+      // First time this browser visits — increment the counter
+      fetch(`${BASE}/hit/${NS}/${KEY}`)
+        .then(r => r.json())
+        .then(data => {
+          localStorage.setItem(FLAG, '1');
+          show(data.value);
+        })
+        .catch(() => { el.textContent = '—'; });
+    } else {
+      // Returning visitor — just read the current total (no increment)
+      fetch(`${BASE}/get/${NS}/${KEY}`)
+        .then(r => r.json())
+        .then(data => { show(data.value); })
+        .catch(() => { el.textContent = '—'; });
+    }
+  }
+
+  /* ================================================================
      INIT ALL
      ================================================================ */
   document.addEventListener('DOMContentLoaded', () => {
@@ -319,6 +365,7 @@
     initSmoothScroll();
     initGlitch();
     initNavShadow();
+    initVisitorCounter();
   });
 
 })();
