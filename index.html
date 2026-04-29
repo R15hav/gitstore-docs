@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="a44U-4mN64VqM_YLqrNAQ7luvdqEdOVIKm_kWcIitcM" />
+
+  <!-- ── Google Analytics 4 ──
+       Replace G-XXXXXXXXXX with your Measurement ID from:
+       analytics.google.com → Admin → Data Streams → your stream → Measurement ID
+  ── -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX', {
+      page_title: document.title,
+      page_location: window.location.href,
+      send_page_view: true
+    });
+  </script>
+
+  <!-- ── Primary SEO ── -->
+  <title>GitStore — Discover &amp; Download Open-Source Apps | Powered by GitHub</title>
+  <meta name="description" content="Browse thousands of open-source apps for Android, Linux, Windows and macOS. GitStore is a free GitHub-powered app store — no account required, no ads, no installs." />
+  <meta name="keywords" content="open source app store, github apps, android open source, linux apps, free software, github search, open source software, gitstore" />
+  <meta name="author" content="GitStore" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+  <meta property="og:title"       content="GitStore — Discover &amp; Download Open-Source Apps" />
+  <meta property="og:description" content="Browse thousands of open-source apps for Android, Linux, Windows and macOS. Free. No account required. Powered by GitHub." />
+  <meta property="og:image"       content="https://gitstore.netlify.app/logo512.png" />
+  <meta property="og:image:width"  content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:site_name"   content="GitStore" />
+  <meta property="og:locale"      content="en_US" />
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="GitStore — Discover Open-Source Apps" />
+  <meta name="twitter:description" content="Free GitHub-powered app store for Android, Linux, Windows and macOS. No account needed." />
+  <meta name="twitter:image"       content="https://gitstore.netlify.app/logo512.png" />
+
+  <!-- ── Theme ── -->
+  <meta name="theme-color" content="#08080f" />
+
+  <!-- ── JSON-LD Structured Data ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "GitStore",
+    "url": "https://gitstore.netlify.app/",
+    "description": "An open-source app store powered by the GitHub API. Browse, search and download open-source applications for Android, Linux, Windows, and macOS.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Android, Linux, Windows, macOS, Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Search GitHub repositories by topic",
+      "Advanced search builder with filters",
+      "Repository README rendering",
+      "Release and download management",
+      "Platform filtering",
+      "Dark and light theme"
+    ],
+    "sameAs": [
+      "https://gitstore.netlify.app/"
+    ]
+  }
+  </script>
+
+  <!-- ── Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+
+  <!-- ── Styles ── -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ================================================================
+     NAVIGATION
+     ================================================================ -->
+<header>
+  <nav class="px-nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="px-nav-inner">
+
+        <!-- Brand -->
+        <a href="index.html" class="px-brand" aria-label="GitStore home">
+          <span class="px-brand-dot" aria-hidden="true"></span>
+          <span class="px-brand-text">GIT<span class="px-brand-accent">STORE</span></span>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="px-nav-links" role="list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How it Works</a></li>
+          <li><a href="#preview">Preview</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="manual.html">Manual</a></li>
+        </ul>
+
+        <!-- Right actions -->
+        <div class="px-nav-right">
+          <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer"
+             class="px-btn px-btn-green" aria-label="Open GitStore app">
+            ▶ LAUNCH APP
+          </a>
+          <!-- Mobile hamburger -->
+          <button class="px-hamburger" aria-expanded="false" aria-controls="mobile-menu"
+                  aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div><!-- /.px-nav-inner -->
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="px-mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <ul role="list">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how-it-works">How it Works</a></li>
+      <li><a href="#preview">App Preview</a></li>
+      <li><a href="#quickstart">Quick Start</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="manual.html">User Manual</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- ================================================================
+     HERO
+     ================================================================ -->
+<section class="px-hero" id="hero" aria-label="Hero">
+  <!-- Decorative background layers -->
+  <div class="px-hero-bg" aria-hidden="true"></div>
+  <div class="px-hero-scanline" aria-hidden="true"></div>
+  <div class="px-particles" id="particles" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="px-hero-inner">
+
+      <!-- Left: copy -->
+      <div class="px-hero-content">
+        <p class="px-hero-eyebrow">// OPEN-SOURCE APP STORE //</p>
+
+        <h1 class="px-hero-title" aria-label="GitStore">
+          <span class="px-typewriter" data-text="GITSTORE">GITSTORE</span>
+          <span class="glitch-layer-1" aria-hidden="true"></span>
+          <span class="glitch-layer-2" aria-hidden="true"></span>
+        </h1>
+
+        <p class="px-hero-subtitle">
+          <span class="px-cursor">The Open-Source App Store</span>
+        </p>
+
+        <p class="px-hero-body">
+          Discover, browse &amp; download the best open-source apps for
+          <strong>Android</strong>, <strong>Linux</strong>, <strong>Windows</strong> and more —
+          all powered by the GitHub API. Free. No ads. No account needed.
+        </p>
+
+        <div class="px-hero-ctas">
+          <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer"
+             class="px-btn px-btn-green px-btn-lg">
+            ▶ LAUNCH GITSTORE
+          </a>
+          <a href="manual.html" class="px-btn px-btn-cyan px-btn-lg">
+            📖 READ MANUAL
+          </a>
+        </div>
+
+        <div class="px-hero-chips" role="list" aria-label="Key features">
+          <span class="px-chip" role="listitem">✓ 100% FREE</span>
+          <span class="px-chip" role="listitem">✓ GITHUB POWERED</span>
+          <span class="px-chip" role="listitem">✓ NO ACCOUNT NEEDED</span>
+        </div>
+      </div>
+
+      <!-- Right: terminal mockup -->
+      <div class="px-terminal-wrap" aria-hidden="true">
+        <div class="px-terminal" role="presentation">
+          <div class="px-terminal-bar">
+            <span class="px-terminal-dot"></span>
+            <span class="px-terminal-dot"></span>
+            <span class="px-terminal-dot"></span>
+            <span class="px-terminal-title">GITSTORE v2.0</span>
+          </div>
+          <div class="px-terminal-body">
+            <div class="px-terminal-line">
+              <span class="px-terminal-prompt">$</span>
+              <span class="px-terminal-cmd px-terminal-type" data-text="search &quot;music-player&quot;">search "music-player"</span>
+            </div>
+            <div class="px-terminal-out green px-terminal-type" data-text="✓ Found 847 repositories">✓ Found 847 repositories</div>
+            <div class="px-terminal-out px-terminal-type" data-text="Showing top results...">Showing top results...</div>
+            <div class="px-terminal-out" style="margin-top:8px">
+              <div class="px-terminal-type" data-text="► vlc-android — ★ 8.2k">► vlc-android — ★ 8.2k</div>
+              <div class="px-terminal-type" data-text="► musicpod — ★ 2.1k">► musicpod — ★ 2.1k</div>
+              <div class="px-terminal-type" data-text="► harmonoid — ★ 3.4k">► harmonoid — ★ 3.4k</div>
+            </div>
+            <div class="px-terminal-line" style="margin-top:10px">
+              <span class="px-terminal-prompt">$</span>
+              <span class="px-terminal-cursor">█</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     STATS BAR
+     ================================================================ -->
+<section class="px-stats-bar" aria-label="Key statistics">
+  <div class="container">
+    <div class="px-stats-inner" role="list">
+      <div class="px-stat-item" role="listitem">
+        <span class="px-stat-num glow-green" id="stat-repos">∞</span>
+        <span class="px-stat-lbl">OPEN-SOURCE REPOS</span>
+      </div>
+      <div class="px-stat-item" role="listitem">
+        <span class="px-stat-num" style="color:var(--px-cyan)" id="stat-plat">4</span>
+        <span class="px-stat-lbl">PLATFORMS SUPPORTED</span>
+      </div>
+      <div class="px-stat-item" role="listitem">
+        <span class="px-stat-num" style="color:var(--px-green)" id="stat-ads">0</span>
+        <span class="px-stat-lbl">ADS &amp; TRACKERS</span>
+      </div>
+      <div class="px-stat-item" role="listitem">
+        <span class="px-stat-num glow-cyan" id="stat-free">100%</span>
+        <span class="px-stat-lbl">FREE FOREVER</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FEATURES
+     ================================================================ -->
+<section class="section" id="features" aria-label="Features">
+  <div class="container">
+
+    <div class="section-header text-center reveal">
+      <span class="section-label">// FEATURES //</span>
+      <h2 class="section-title px-heading">Everything You Need</h2>
+      <p class="section-sub">
+        GitStore packs everything a great app store should have —
+        built around the world's largest open-source platform.
+      </p>
+    </div>
+
+    <div class="px-features-grid">
+
+      <article class="px-feature-card reveal delay-1" tabindex="0">
+        <span class="px-feature-icon" aria-hidden="true">🔍</span>
+        <h3 class="px-feature-title">Topic Search</h3>
+        <p class="px-feature-desc">
+          Search any GitHub topic — games, tools, utilities, desktop apps, and more.
+          Instant results from millions of public repositories.
+        </p>
+      </article>
+
+      <article class="px-feature-card reveal delay-2" tabindex="0">
+        <span class="px-feature-icon" aria-hidden="true">⚡</span>
+        <h3 class="px-feature-title">Advanced Search Builder</h3>
+        <p class="px-feature-desc">
+          Filter by programming language, star count, fork count, license type,
+          creation date, and platform — all from a visual query builder.
+        </p>
+      </article>
+
+      <article class="px-feature-card reveal delay-3" tabindex="0">
+        <span class="px-feature-icon" aria-hidden="true">📄</span>
+        <h3 class="px-feature-title">Rich Detail Pages</h3>
+        <p class="px-feature-desc">
+          Every repository has a full detail page with rendered README,
+          stat bar (stars, forks, issues), language, license, and topics.
+        </p>
+      </article>
+
+      <article class="px-feature-card reveal delay-4" tabindex="0">
+        <span class="px-feature-icon" aria-hidden="true">📦</span>
+        <h3 class="px-feature-title">Releases &amp; Downloads</h3>
+        <p class="px-feature-desc">
+          Browse every tagged release and download installer assets directly —
+          APKs, AppImages, .exe installers, tarballs and more.
+        </p>
+      </article>
+
+      <article class="px-feature-card reveal delay-5" tabindex="0">
+        <span class="px-feature-icon" aria-hidden="true">🖥️</span>
+        <h3 class="px-feature-title">Platform Filtering</h3>
+        <p class="px-feature-desc">
+          Filter results to show only Android, Linux, Windows, macOS,
+          or cross-platform apps using smart topic detection.
+        </p>
+      </article>
+
+      <article class="px-feature-card reveal delay-6" tabindex="0">
+        <span class="px-feature-icon" aria-hidden="true">🌗</span>
+        <h3 class="px-feature-title">Dark &amp; Light Theme</h3>
+        <p class="px-feature-desc">
+          Switch between pixel-perfect dark and light modes.
+          Your preference is saved across sessions automatically.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<hr class="px-divider" style="margin:0" aria-hidden="true" />
+
+<!-- ================================================================
+     HOW IT WORKS
+     ================================================================ -->
+<section class="section" id="how-it-works" aria-label="How it works">
+  <div class="container">
+
+    <div class="section-header text-center reveal">
+      <span class="section-label">// HOW IT WORKS //</span>
+      <h2 class="section-title px-heading">Three Steps to Find Your App</h2>
+      <p class="section-sub">
+        No sign-up, no install, no fuss. Open it in any browser and start exploring.
+      </p>
+    </div>
+
+    <div class="px-steps" role="list">
+
+      <div class="px-step reveal-left delay-1" role="listitem">
+        <span class="px-step-num" aria-hidden="true">01</span>
+        <h3 class="px-step-title">Search a Topic</h3>
+        <p class="px-step-body">
+          Type any keyword or GitHub topic into the search bar and hit Enter.
+          Use the Advanced Search builder to add language, star, or date filters.
+        </p>
+        <div class="px-step-example" aria-label="Example searches">
+          e.g. &quot;music-player&quot; · &quot;android&quot; · &quot;linux-desktop&quot; · &quot;file-manager&quot;
+        </div>
+      </div>
+
+      <div class="px-step reveal delay-2" role="listitem">
+        <span class="px-step-num" aria-hidden="true">02</span>
+        <h3 class="px-step-title">Browse Results</h3>
+        <p class="px-step-body">
+          Scroll through result cards showing repo name, owner avatar,
+          star count, language badge, and a short description.
+          The top featured card is highlighted for easy spotting.
+        </p>
+        <div class="px-step-example" aria-label="Result features">
+          stars · forks · language · platform badge · description
+        </div>
+      </div>
+
+      <div class="px-step reveal-right delay-3" role="listitem">
+        <span class="px-step-num" aria-hidden="true">03</span>
+        <h3 class="px-step-title">Download &amp; Explore</h3>
+        <p class="px-step-body">
+          Click any card to open the detail page. Read the full README,
+          check repo stats, then open the Releases panel to download
+          the installer for your platform.
+        </p>
+        <div class="px-step-example" aria-label="Download details">
+          README · stats · releases → APK / AppImage / .exe / .tar.gz
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     PLATFORM SUPPORT STRIP
+     ================================================================ -->
+<div class="px-platform-strip" aria-label="Supported platforms">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:1.25rem;">
+      <span class="section-label reveal">// PLATFORM SUPPORT //</span>
+    </div>
+    <div class="px-platform-inner" role="list">
+      <div class="px-platform-item reveal delay-1" role="listitem">
+        <span class="px-platform-icon" aria-hidden="true">🤖</span>
+        <span class="px-platform-name px-badge px-badge-android">Android</span>
+      </div>
+      <div class="px-platform-item reveal delay-2" role="listitem">
+        <span class="px-platform-icon" aria-hidden="true">🐧</span>
+        <span class="px-platform-name px-badge px-badge-linux">Linux</span>
+      </div>
+      <div class="px-platform-item reveal delay-3" role="listitem">
+        <span class="px-platform-icon" aria-hidden="true">🪟</span>
+        <span class="px-platform-name px-badge px-badge-windows">Windows</span>
+      </div>
+      <div class="px-platform-item reveal delay-4" role="listitem">
+        <span class="px-platform-icon" aria-hidden="true">🍎</span>
+        <span class="px-platform-name px-badge px-badge-macos">macOS</span>
+      </div>
+      <div class="px-platform-item reveal delay-5" role="listitem">
+        <span class="px-platform-icon" aria-hidden="true">🌐</span>
+        <span class="px-platform-name px-badge px-badge-web">Web / PWA</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================
+     APP PREVIEW
+     ================================================================ -->
+<section class="section px-demo-section" id="preview" aria-label="App preview">
+  <div class="container">
+
+    <div class="section-header text-center reveal">
+      <span class="section-label">// APP PREVIEW //</span>
+      <h2 class="section-title px-heading">See It in Action</h2>
+      <p class="section-sub">
+        A live pixel-perfect interface — search results load in real time from GitHub.
+      </p>
+    </div>
+
+    <div class="px-demo-window reveal" role="img" aria-label="GitStore interface preview">
+      <!-- Title bar -->
+      <div class="px-demo-titlebar">
+        <span class="px-demo-dot red"></span>
+        <span class="px-demo-dot yellow"></span>
+        <span class="px-demo-dot green"></span>
+        <span class="px-demo-url">gitstore.netlify.app</span>
+      </div>
+
+      <!-- Fake search bar -->
+      <div class="px-demo-search-bar" aria-hidden="true">
+        <span class="px-demo-search-icon">⌕</span>
+        <span class="px-demo-search-text">music-player</span>
+        <span class="px-demo-search-cursor">█</span>
+      </div>
+
+      <!-- Fake result cards grid -->
+      <div class="px-demo-results" aria-hidden="true">
+
+        <div class="px-demo-card" style="border-color:var(--px-green);box-shadow:3px 3px 0 var(--px-green)">
+          <div class="px-demo-card-owner">
+            <span class="px-demo-avatar"></span>
+            videolan
+          </div>
+          <div class="px-demo-card-name">vlc-android</div>
+          <div class="px-demo-card-stars">★ 8,214</div>
+          <div class="px-demo-card-desc">VLC media player for Android</div>
+          <div style="margin-top:6px">
+            <span class="px-badge px-badge-android" style="font-size:6px">ANDROID</span>
+          </div>
+        </div>
+
+        <div class="px-demo-card">
+          <div class="px-demo-card-owner">
+            <span class="px-demo-avatar"></span>
+            ubuntu-flutter
+          </div>
+          <div class="px-demo-card-name">musicpod</div>
+          <div class="px-demo-card-stars">★ 2,105</div>
+          <div class="px-demo-card-desc">Music, radio, TV &amp; podcasts</div>
+          <div style="margin-top:6px">
+            <span class="px-badge px-badge-linux" style="font-size:6px">LINUX</span>
+          </div>
+        </div>
+
+        <div class="px-demo-card">
+          <div class="px-demo-card-owner">
+            <span class="px-demo-avatar"></span>
+            harmonoid
+          </div>
+          <div class="px-demo-card-name">harmonoid</div>
+          <div class="px-demo-card-stars">★ 3,421</div>
+          <div class="px-demo-card-desc">Elegant music player</div>
+          <div style="margin-top:6px">
+            <span class="px-badge px-badge-web" style="font-size:6px">CROSS</span>
+          </div>
+        </div>
+
+        <div class="px-demo-card">
+          <div class="px-demo-card-owner">
+            <span class="px-demo-avatar"></span>
+            maxrave-from
+          </div>
+          <div class="px-demo-card-name">SimpMusic</div>
+          <div class="px-demo-card-stars">★ 1,872</div>
+          <div class="px-demo-card-desc">Simple YouTube music player</div>
+          <div style="margin-top:6px">
+            <span class="px-badge px-badge-android" style="font-size:6px">ANDROID</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:1.5rem;" class="reveal">
+      <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer"
+         class="px-btn px-btn-green">
+        ▶ TRY THE LIVE APP
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================================================================
+     QUICK START
+     ================================================================ -->
+<section class="section" id="quickstart" aria-label="Quick start guide">
+  <div class="container">
+
+    <div class="section-header text-center reveal">
+      <span class="section-label">// QUICK START //</span>
+      <h2 class="section-title px-heading">Get Started in 60 Seconds</h2>
+    </div>
+
+    <div class="px-quickstart reveal">
+      <h3 class="px-qs-title">// GETTING STARTED</h3>
+      <ol class="px-qs-list" role="list">
+
+        <li class="px-qs-item" role="listitem">
+          <span class="px-qs-num" aria-hidden="true">01</span>
+          <div>
+            <strong>Visit the app</strong>
+            Open <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer">gitstore.netlify.app</a> in any modern browser. No sign-up, no install required.
+          </div>
+        </li>
+
+        <li class="px-qs-item" role="listitem">
+          <span class="px-qs-num" aria-hidden="true">02</span>
+          <div>
+            <strong>Search by topic or keyword</strong>
+            Type a topic like <code>music-player</code>, <code>android</code>, or <code>file-manager</code> in the search bar and press Enter.
+          </div>
+        </li>
+
+        <li class="px-qs-item" role="listitem">
+          <span class="px-qs-num" aria-hidden="true">03</span>
+          <div>
+            <strong>Use Advanced Search for precise filtering</strong>
+            Click the ⚡ icon next to the search bar to open the Advanced Search builder. Filter by language, star count, license, date, and platform.
+          </div>
+        </li>
+
+        <li class="px-qs-item" role="listitem">
+          <span class="px-qs-num" aria-hidden="true">04</span>
+          <div>
+            <strong>Open a detail page</strong>
+            Click any result card to open the repository detail page. Read the full README, check stats, and explore topics.
+          </div>
+        </li>
+
+        <li class="px-qs-item" role="listitem">
+          <span class="px-qs-num" aria-hidden="true">05</span>
+          <div>
+            <strong>Download a release</strong>
+            Click the <strong style="color:var(--px-cyan)">RELEASES</strong> button on the detail page. Browse tagged releases and download the asset for your platform.
+          </div>
+        </li>
+
+      </ol>
+
+      <div class="px-qs-note" role="note">
+        ⚠ Note: GitHub API allows 60 requests/hour without authentication. If searches stop returning results, wait a few minutes and try again.
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:1.5rem;" class="reveal">
+      <a href="manual.html" class="px-btn px-btn-cyan">
+        📖 FULL USER MANUAL →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<hr class="px-divider" style="margin:0" aria-hidden="true" />
+
+<!-- ================================================================
+     FAQ
+     ================================================================ -->
+<section class="section" id="faq" aria-label="Frequently asked questions">
+  <div class="container">
+
+    <div class="section-header text-center reveal">
+      <span class="section-label">// FAQ //</span>
+      <h2 class="section-title px-heading">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="px-faq-list" role="list">
+
+      <details class="px-faq-item" role="listitem">
+        <summary>Is GitStore completely free to use?</summary>
+        <div class="px-faq-answer">
+          Yes, 100% free — always. GitStore doesn't charge anything, show ads,
+          or collect any personal data. It's a web app that reads GitHub's public API.
+        </div>
+      </details>
+
+      <details class="px-faq-item" role="listitem">
+        <summary>Do I need a GitHub account to use it?</summary>
+        <div class="px-faq-answer">
+          No. GitStore uses GitHub's unauthenticated public API — you can browse,
+          search, read READMEs and download releases without any account.
+        </div>
+      </details>
+
+      <details class="px-faq-item" role="listitem">
+        <summary>Where does the data come from?</summary>
+        <div class="px-faq-answer">
+          All data comes directly from the
+          <a href="https://docs.github.com/en/rest" target="_blank" rel="noopener noreferrer">GitHub REST API</a>.
+          Repository names, descriptions, star counts, READMEs, and release assets
+          are fetched in real time — nothing is stored on a backend.
+        </div>
+      </details>
+
+      <details class="px-faq-item" role="listitem">
+        <summary>Why did my search stop working?</summary>
+        <div class="px-faq-answer">
+          GitHub's unauthenticated API is rate-limited to <code>60 requests/hour</code>
+          per IP address. If you've made many searches in a short time, you'll need to
+          wait until your rate limit resets (typically within the hour). The app shows
+          an error message when this happens.
+        </div>
+      </details>
+
+      <details class="px-faq-item" role="listitem">
+        <summary>What platforms and file types are supported?</summary>
+        <div class="px-faq-answer">
+          GitStore supports <strong>Android</strong> (APK), <strong>Linux</strong>
+          (AppImage, .deb, .rpm, .tar.gz), <strong>Windows</strong> (.exe, .msi, .zip),
+          <strong>macOS</strong> (.dmg, .pkg), and cross-platform apps. Platform detection
+          is based on GitHub repository topics and release asset filenames.
+        </div>
+      </details>
+
+      <details class="px-faq-item" role="listitem">
+        <summary>Can I install GitStore as an app on my device?</summary>
+        <div class="px-faq-answer">
+          GitStore is a web app — no desktop install required. You can add it to your
+          home screen on mobile (Android/iOS) using your browser's "Add to Home Screen" option.
+          On desktop, Chrome and Edge let you install PWAs from the address bar.
+        </div>
+      </details>
+
+      <details class="px-faq-item" role="listitem">
+        <summary>Is GitStore affiliated with GitHub?</summary>
+        <div class="px-faq-answer">
+          No. GitStore is an independent community project. It uses GitHub's public API
+          but is not created by, endorsed by, or affiliated with GitHub, Inc. or Microsoft.
+        </div>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================================================================
+     CTA BANNER
+     ================================================================ -->
+<section class="px-cta-banner" aria-label="Call to action">
+  <div class="container">
+    <h2 class="px-cta-heading reveal">READY TO EXPLORE?</h2>
+    <p class="px-cta-sub reveal delay-1">
+      Thousands of open-source apps are one search away. Start now — no sign-up needed.
+    </p>
+    <div class="px-cta-btns reveal delay-2">
+      <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer"
+         class="px-btn px-btn-green px-btn-lg">
+        ▶ LAUNCH GITSTORE
+      </a>
+      <a href="manual.html" class="px-btn px-btn-cyan">
+        📖 READ THE MANUAL
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer class="px-footer" role="contentinfo">
+  <div class="container">
+    <div class="px-footer-inner">
+
+      <div class="px-footer-brand" aria-label="GitStore">
+        GIT<span>STORE</span>
+      </div>
+
+      <ul class="px-footer-links" role="list" aria-label="Footer navigation">
+        <li><a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer">Launch App</a></li>
+        <li><a href="manual.html">User Manual</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#how-it-works">How it Works</a></li>
+      </ul>
+
+      <p class="px-footer-note">
+        Built with ♥ using the GitHub API &nbsp;·&nbsp;
+        Not affiliated with GitHub, Inc. or Microsoft &nbsp;·&nbsp;
+        Open-source software directory
+      </p>
+
+    </div>
+  </div>
+</footer>
+
+<!-- ================================================================
+     SCRIPTS
+     ================================================================ -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

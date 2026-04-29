@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── Google Analytics 4 — same Measurement ID as index.html ── -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX', {
+      page_title: document.title,
+      page_location: window.location.href,
+      send_page_view: true
+    });
+  </script>
+
+  <!-- ── Primary SEO ── -->
+  <title>GitStore User Manual — How to Search, Browse &amp; Download Open-Source Apps</title>
+  <meta name="description" content="Complete guide to using GitStore: how to search GitHub topics, use advanced filters, browse repo results, view READMEs, and download releases for Android, Linux, Windows and macOS." />
+  <meta name="keywords" content="gitstore manual, open source app store guide, github search help, how to download open source apps, android linux windows apps github" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO/manual.html" />
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type"        content="article" />
+  <meta property="og:url"         content="https://YOUR-USERNAME.github.io/YOUR-REPO/manual.html" />
+  <meta property="og:title"       content="GitStore User Manual — How to Search, Browse &amp; Download" />
+  <meta property="og:description" content="Step-by-step guide to using GitStore. Learn to search topics, use advanced filters, browse repos, view READMEs, and download releases." />
+  <meta property="og:image"       content="https://gitstore.netlify.app/logo512.png" />
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card"        content="summary" />
+  <meta name="twitter:title"       content="GitStore User Manual" />
+  <meta name="twitter:description" content="Step-by-step guide to using GitStore — the free open-source app store powered by GitHub." />
+  <meta name="twitter:image"       content="https://gitstore.netlify.app/logo512.png" />
+
+  <meta name="theme-color" content="#08080f" />
+
+  <!-- ── JSON-LD ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "GitStore User Manual — How to Search, Browse & Download Open-Source Apps",
+    "description": "Complete user guide for GitStore, an open-source app store powered by the GitHub API.",
+    "url": "https://YOUR-USERNAME.github.io/YOUR-REPO/manual.html",
+    "author": { "@type": "Organization", "name": "GitStore" },
+    "publisher": { "@type": "Organization", "name": "GitStore" },
+    "about": {
+      "@type": "WebApplication",
+      "name": "GitStore",
+      "url": "https://gitstore.netlify.app/"
+    }
+  }
+  </script>
+
+  <!-- ── Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+
+  <!-- ── Styles ── -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ================================================================
+     NAVIGATION
+     ================================================================ -->
+<header>
+  <nav class="px-nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="px-nav-inner">
+
+        <a href="index.html" class="px-brand" aria-label="Back to GitStore home">
+          <span class="px-brand-dot" aria-hidden="true"></span>
+          <span class="px-brand-text">GIT<span class="px-brand-accent">STORE</span></span>
+        </a>
+
+        <ul class="px-nav-links" role="list">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#how-it-works">How it Works</a></li>
+          <li><a href="manual.html" aria-current="page" style="color:var(--px-green)">Manual</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+
+        <div class="px-nav-right">
+          <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer"
+             class="px-btn px-btn-green" aria-label="Open GitStore app">
+            ▶ LAUNCH APP
+          </a>
+          <button class="px-hamburger" aria-expanded="false" aria-controls="mobile-menu"
+                  aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <div class="px-mobile-menu" id="mobile-menu">
+    <ul role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#how-it-works">How it Works</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="manual.html">User Manual</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ================================================================
+     MANUAL PAGE HEADER
+     ================================================================ -->
+<div style="background:var(--px-surface);border-bottom:2px solid var(--px-border);padding:2rem 0;">
+  <div class="container">
+    <span class="section-label">// DOCUMENTATION //</span>
+    <h1 style="font-family:var(--font-pixel);font-size:clamp(12px,2vw,18px);color:var(--px-green);line-height:2;margin-bottom:0.5rem;">
+      GitStore User Manual
+    </h1>
+    <p style="font-family:var(--font-retro);font-size:19px;color:var(--px-muted);">
+      Everything you need to know to find, browse and download open-source apps.
+    </p>
+  </div>
+</div>
+
+<!-- ================================================================
+     TWO-COLUMN LAYOUT
+     ================================================================ -->
+<div class="px-manual-layout">
+
+  <!-- ── Sidebar (desktop) ── -->
+  <aside class="px-sidebar" role="complementary" aria-label="Manual table of contents">
+    <div class="px-sidebar-header">📖 CONTENTS</div>
+    <nav aria-label="Manual sections">
+      <ul class="px-sidebar-nav" role="list">
+        <li class="px-sidebar-section">Overview</li>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#navigating">Navigating the App</a></li>
+
+        <li class="px-sidebar-section">Search</li>
+        <li><a href="#basic-search">Basic Search</a></li>
+        <li><a href="#advanced-search">Advanced Search Builder</a></li>
+
+        <li class="px-sidebar-section">Results</li>
+        <li><a href="#browsing-results">Browsing Results</a></li>
+        <li><a href="#detail-page">Repository Detail Page</a></li>
+
+        <li class="px-sidebar-section">Downloads</li>
+        <li><a href="#releases">Releases &amp; Downloads</a></li>
+        <li><a href="#platform-filtering">Platform Filtering</a></li>
+
+        <li class="px-sidebar-section">Settings</li>
+        <li><a href="#theme-toggle">Theme Toggle</a></li>
+
+        <li class="px-sidebar-section">Troubleshooting</li>
+        <li><a href="#rate-limits">Rate Limits</a></li>
+        <li><a href="#shortcuts">Keyboard Shortcuts</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- ── Main content ── -->
+  <main class="px-manual-content" id="manual-main">
+
+    <!-- Mobile TOC toggle -->
+    <details class="px-toc-toggle" aria-label="Table of contents">
+      <summary>📖 TABLE OF CONTENTS</summary>
+      <div class="px-toc-toggle-body">
+        <ul role="list">
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#navigating">Navigating the App</a></li>
+          <li><a href="#basic-search">Basic Search</a></li>
+          <li><a href="#advanced-search">Advanced Search Builder</a></li>
+          <li><a href="#browsing-results">Browsing Results</a></li>
+          <li><a href="#detail-page">Repository Detail Page</a></li>
+          <li><a href="#releases">Releases &amp; Downloads</a></li>
+          <li><a href="#platform-filtering">Platform Filtering</a></li>
+          <li><a href="#theme-toggle">Theme Toggle</a></li>
+          <li><a href="#rate-limits">Rate Limits</a></li>
+          <li><a href="#shortcuts">Keyboard Shortcuts</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </details>
+
+    <!-- ============================================================
+         1. INTRODUCTION
+         ============================================================ -->
+    <section class="px-manual-section" id="introduction" aria-labelledby="intro-title">
+      <h2 class="px-manual-section-title" id="intro-title">Introduction</h2>
+      <div class="px-manual-body">
+        <p>
+          <strong>GitStore</strong> is a free, browser-based open-source app store powered
+          entirely by the <a href="https://docs.github.com/en/rest" target="_blank" rel="noopener noreferrer">GitHub REST API</a>.
+          It lets you search GitHub repositories by topic, filter by platform or language,
+          read project READMEs, and download pre-built release assets — all without
+          creating an account or installing anything.
+        </p>
+        <p>
+          Think of it as a curated window into GitHub's enormous library of open-source
+          software, presented in a familiar app-store interface. Whether you're looking for
+          an Android music player, a Linux file manager, a Windows utility, or a macOS
+          productivity tool, GitStore helps you find it in seconds.
+        </p>
+
+        <div class="px-manual-box tip">
+          <span class="px-manual-box-label">TIP</span>
+          GitStore works on any modern browser — Chrome, Firefox, Safari, Edge.
+          No install or sign-up required. Just visit
+          <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer">gitstore.netlify.app</a>.
+        </div>
+
+        <h3>Who Is It For?</h3>
+        <ul>
+          <li>Users who want to discover open-source alternatives to paid apps</li>
+          <li>Developers browsing GitHub repositories by topic</li>
+          <li>Linux / Android users looking for community-maintained software</li>
+          <li>Anyone who wants to download GitHub release assets without navigating raw GitHub pages</li>
+        </ul>
+
+        <h3>What GitStore Is Not</h3>
+        <ul>
+          <li>It does not host, mirror, or distribute any software itself — all downloads come directly from GitHub</li>
+          <li>It does not support private repositories or authenticated GitHub features</li>
+          <li>It is not affiliated with GitHub, Inc. or Microsoft</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         2. NAVIGATING THE APP
+         ============================================================ -->
+    <section class="px-manual-section" id="navigating" aria-labelledby="nav-title">
+      <h2 class="px-manual-section-title" id="nav-title">Navigating the App</h2>
+      <div class="px-manual-body">
+
+        <h3>The Navbar</h3>
+        <p>
+          The sticky top navbar contains three key elements:
+        </p>
+        <ul>
+          <li><strong>GitStore logo</strong> — clicking it always returns you to the home page</li>
+          <li><strong>Search bar</strong> — the primary way to find repositories by topic or keyword</li>
+          <li><strong>Theme toggle</strong> — the sun/moon icon switches between dark and light mode</li>
+        </ul>
+        <p>
+          On mobile, the search bar expands below the logo row and the theme toggle remains visible.
+        </p>
+
+        <h3>The Home Page</h3>
+        <p>
+          The home page shows two main areas:
+        </p>
+        <ul>
+          <li>
+            <strong>Featured Carousel</strong> — a rotating slideshow of hand-picked or recently
+            popular repositories. Each slide shows the repo name, owner avatar, description,
+            and a direct link to its detail page.
+          </li>
+          <li>
+            <strong>Section Grid</strong> — a scrollable grid of result cards from a default
+            topic search (currently <code>playstore</code>-tagged repos). Each card shows
+            the repo name, owner, star count, description, and platform badge.
+          </li>
+        </ul>
+
+        <h3>The Three Page Types</h3>
+        <table class="px-step-table" aria-label="Page types">
+          <thead>
+            <tr>
+              <th>Page</th>
+              <th>URL Pattern</th>
+              <th>What It Shows</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Home</td>
+              <td><code>/</code></td>
+              <td>Featured carousel + default topic grid</td>
+            </tr>
+            <tr>
+              <td>Search Results</td>
+              <td><code>/searched/:query</code></td>
+              <td>Filtered list of repos matching your search</td>
+            </tr>
+            <tr>
+              <td>Repository Detail</td>
+              <td><code>/Detail/:id</code></td>
+              <td>Full repo info, README, stats, releases</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="px-manual-box info">
+          <span class="px-manual-box-label">NOTE</span>
+          GitStore is a Single Page Application (SPA). Page navigation happens
+          client-side — the browser URL updates but no full page reload occurs.
+          The back button works normally.
+        </div>
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         3. BASIC SEARCH
+         ============================================================ -->
+    <section class="px-manual-section" id="basic-search" aria-labelledby="basic-search-title">
+      <h2 class="px-manual-section-title" id="basic-search-title">Basic Search</h2>
+      <div class="px-manual-body">
+
+        <p>
+          The search bar in the navbar is the fastest way to find repositories.
+          It searches GitHub's repository index by <strong>topic</strong> — the tags
+          repo owners add to categorise their projects.
+        </p>
+
+        <h3>How to Search</h3>
+        <ol>
+          <li>Click on the search bar in the navbar (it's always visible at the top)</li>
+          <li>Type a topic, keyword, or app name</li>
+          <li>Press <strong>Enter</strong> or click the search icon</li>
+          <li>The app navigates to the results page (<code>/searched/:query</code>)</li>
+        </ol>
+
+        <h3>What to Search For</h3>
+        <p>
+          The most effective searches use GitHub topic names. Good examples:
+        </p>
+        <table class="px-step-table" aria-label="Search examples">
+          <thead>
+            <tr><th>Search Term</th><th>What You'll Find</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>music-player</code></td><td>Music player apps</td></tr>
+            <tr><td><code>android</code></td><td>All Android repositories</td></tr>
+            <tr><td><code>file-manager</code></td><td>File manager apps</td></tr>
+            <tr><td><code>linux-desktop</code></td><td>Linux desktop apps</td></tr>
+            <tr><td><code>video-player</code></td><td>Video player software</td></tr>
+            <tr><td><code>password-manager</code></td><td>Password management tools</td></tr>
+            <tr><td><code>flutter</code></td><td>Apps built with Flutter</td></tr>
+            <tr><td><code>games</code></td><td>Open-source games</td></tr>
+            <tr><td><code>terminal</code></td><td>Terminal emulators and CLI tools</td></tr>
+            <tr><td><code>browser</code></td><td>Web browser projects</td></tr>
+          </tbody>
+        </table>
+
+        <div class="px-manual-box tip">
+          <span class="px-manual-box-label">TIP</span>
+          Multi-word topics use hyphens: <code>music-player</code> not
+          <code>music player</code>. Single words like <code>android</code> or
+          <code>games</code> also work well.
+        </div>
+
+        <h3>Search Results Order</h3>
+        <p>
+          By default, results are sorted by <strong>best match</strong> (GitHub's relevance
+          algorithm). You can change the sort order using the Advanced Search builder
+          (see the next section).
+        </p>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         4. ADVANCED SEARCH
+         ============================================================ -->
+    <section class="px-manual-section" id="advanced-search" aria-labelledby="adv-search-title">
+      <h2 class="px-manual-section-title" id="adv-search-title">Advanced Search Builder</h2>
+      <div class="px-manual-body">
+
+        <p>
+          The Advanced Search builder lets you compose precise GitHub search queries
+          with multiple filters — without having to know GitHub's query syntax.
+          Click the <strong>⚡ button</strong> on the right side of the search bar to open it.
+        </p>
+
+        <h3>Opening Advanced Search</h3>
+        <ol>
+          <li>Click anywhere in the search bar</li>
+          <li>Click the <strong>⚡</strong> (lightning bolt) button on the right side of the bar</li>
+          <li>The Advanced Search modal slides open</li>
+        </ol>
+
+        <h3>Builder Mode — Available Filters</h3>
+        <p>The Builder tab presents a form with the following filters:</p>
+
+        <table class="px-step-table" aria-label="Advanced search filters">
+          <thead>
+            <tr><th>Filter</th><th>What It Does</th><th>Example</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Topic / Keyword</strong></td>
+              <td>The main search term — a GitHub topic or keyword</td>
+              <td><code>music-player</code></td>
+            </tr>
+            <tr>
+              <td><strong>Language</strong></td>
+              <td>Filter by programming language</td>
+              <td>Kotlin, Python, Rust, C++</td>
+            </tr>
+            <tr>
+              <td><strong>Min Stars</strong></td>
+              <td>Only show repos with at least this many stars</td>
+              <td><code>100</code> or <code>1000</code></td>
+            </tr>
+            <tr>
+              <td><strong>Max Stars</strong></td>
+              <td>Only show repos with at most this many stars</td>
+              <td><code>5000</code></td>
+            </tr>
+            <tr>
+              <td><strong>Min Forks</strong></td>
+              <td>Filter repos with at least this many forks</td>
+              <td><code>50</code></td>
+            </tr>
+            <tr>
+              <td><strong>License</strong></td>
+              <td>Filter by open-source license type</td>
+              <td>MIT, Apache-2.0, GPL-3.0</td>
+            </tr>
+            <tr>
+              <td><strong>Created After</strong></td>
+              <td>Show only repos created after a specific date</td>
+              <td>2022-01-01</td>
+            </tr>
+            <tr>
+              <td><strong>Created Before</strong></td>
+              <td>Show only repos created before a specific date</td>
+              <td>2024-06-01</td>
+            </tr>
+            <tr>
+              <td><strong>Platform</strong></td>
+              <td>Filter by target platform using topic detection</td>
+              <td>Android, Linux, Windows, macOS</td>
+            </tr>
+            <tr>
+              <td><strong>Sort By</strong></td>
+              <td>Order results by stars, forks, or date</td>
+              <td>Stars, Forks, Updated</td>
+            </tr>
+            <tr>
+              <td><strong>Order</strong></td>
+              <td>Ascending or descending</td>
+              <td>Descending (default)</td>
+            </tr>
+            <tr>
+              <td><strong>Has Issues</strong></td>
+              <td>Only show repos that have open issues</td>
+              <td>checkbox</td>
+            </tr>
+            <tr>
+              <td><strong>Has Releases</strong></td>
+              <td>Attempts to filter repos that have at least one release tag</td>
+              <td>checkbox</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Quick Filters Tab</h3>
+        <p>
+          The <strong>Quick Filters</strong> tab offers one-click preset searches for
+          common categories like "Top Android Apps", "Popular Linux Tools", "New Releases",
+          and more. Click any preset to instantly load those results.
+        </p>
+
+        <h3>Query Preview</h3>
+        <p>
+          At the top of the Advanced Search modal, the <strong>Query Preview</strong>
+          field shows the exact GitHub search string being built as you adjust filters.
+          You can also type directly into this field to write custom queries.
+        </p>
+
+        <div class="px-manual-box warn">
+          <span class="px-manual-box-label">NOTE</span>
+          Complex queries with many filters count as a single API request.
+          But if you run many searches in a short time, you may hit GitHub's
+          60 requests/hour rate limit. See <a href="#rate-limits">Rate Limits</a>.
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         5. BROWSING RESULTS
+         ============================================================ -->
+    <section class="px-manual-section" id="browsing-results" aria-labelledby="browse-title">
+      <h2 class="px-manual-section-title" id="browse-title">Browsing Results</h2>
+      <div class="px-manual-body">
+
+        <p>
+          After a search, the Results page displays a grid of repository cards.
+          Each card gives you a quick overview of a repository.
+        </p>
+
+        <h3>Result Cards</h3>
+        <p>Each result card shows:</p>
+        <ul>
+          <li><strong>Owner avatar</strong> — the GitHub user or organisation icon</li>
+          <li><strong>Owner name</strong> — in small pixel text above the repo name</li>
+          <li><strong>Repository name</strong> — the main title, highlighted on hover</li>
+          <li><strong>Star count</strong> — in yellow, e.g. ★ 4,200</li>
+          <li><strong>Description</strong> — the repo's short description</li>
+          <li><strong>Platform badges</strong> — Android / Linux / Windows / macOS detected from topics</li>
+        </ul>
+
+        <h3>Featured Card</h3>
+        <p>
+          The first (or highest-starred) result in each section is displayed as a larger
+          <strong>Featured card</strong> at the top of the grid. It shows the same information
+          but with more space, a "FEATURED" ribbon, and more prominent stats.
+          Click it to open the detail page.
+        </p>
+
+        <h3>Clicking a Card</h3>
+        <p>
+          Clicking any result card navigates to the
+          <strong>Repository Detail Page</strong> for that repo.
+          The browser URL changes to <code>/Detail/:repo-full-name</code>.
+        </p>
+
+        <div class="px-manual-box info">
+          <span class="px-manual-box-label">INFO</span>
+          Results are fetched in real time from GitHub. If you search the same
+          topic twice in quick succession, results may differ slightly as GitHub's
+          index updates continuously.
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         6. REPOSITORY DETAIL PAGE
+         ============================================================ -->
+    <section class="px-manual-section" id="detail-page" aria-labelledby="detail-title">
+      <h2 class="px-manual-section-title" id="detail-title">Repository Detail Page</h2>
+      <div class="px-manual-body">
+
+        <p>
+          The detail page gives you everything about a repository in one view.
+          It's divided into several panels:
+        </p>
+
+        <h3>Hero Panel</h3>
+        <p>At the top, the Hero panel shows:</p>
+        <ul>
+          <li><strong>Owner avatar</strong> — large pixelated image of the repo owner</li>
+          <li><strong>Repository name</strong> — large green title</li>
+          <li><strong>Owner</strong> — link to the GitHub profile</li>
+          <li><strong>Description</strong> — full repository description</li>
+          <li><strong>Action buttons</strong> — View on GitHub, Releases (if available), Star</li>
+        </ul>
+
+        <h3>Stat Bar</h3>
+        <p>A horizontal row of stats beneath the hero shows:</p>
+        <ul>
+          <li><strong>Stars</strong> (yellow) — total GitHub stargazers</li>
+          <li><strong>Forks</strong> (cyan) — number of forks</li>
+          <li><strong>Language</strong> (purple) — primary programming language</li>
+          <li><strong>Issues</strong> (red) — count of open issues</li>
+          <li><strong>License</strong> (green) — SPDX license identifier (e.g. MIT, GPL-3.0)</li>
+        </ul>
+
+        <h3>Topics</h3>
+        <p>
+          Below the stat bar, the repository's GitHub topics are shown as clickable
+          pixel badges. Clicking a topic badge runs a new search for that topic,
+          helping you discover related repositories.
+        </p>
+
+        <h3>README Panel</h3>
+        <p>
+          The bottom panel renders the repository's <code>README.md</code> file.
+          The README is fetched from GitHub, decoded from base64, and rendered as
+          rich Markdown including:
+        </p>
+        <ul>
+          <li>Headings, bold/italic text, bullet lists, numbered lists</li>
+          <li>Code blocks with syntax highlighting</li>
+          <li>Tables, blockquotes, horizontal rules</li>
+          <li>Images — rewritten to point to GitHub's raw content CDN</li>
+          <li>Hyperlinks (open in a new tab)</li>
+        </ul>
+
+        <div class="px-manual-box info">
+          <span class="px-manual-box-label">INFO</span>
+          Relative image paths in READMEs (e.g. <code>./screenshots/app.png</code>)
+          are automatically rewritten to their absolute
+          <code>raw.githubusercontent.com</code> URLs so images load correctly.
+        </div>
+
+        <h3>Navigating Back</h3>
+        <p>
+          Use the browser's Back button, or click the <strong>GitStore logo</strong>
+          in the navbar to return to the home page. The search bar retains your
+          last query if you navigate back to the results page.
+        </p>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         7. RELEASES & DOWNLOADS
+         ============================================================ -->
+    <section class="px-manual-section" id="releases" aria-labelledby="releases-title">
+      <h2 class="px-manual-section-title" id="releases-title">Releases &amp; Downloads</h2>
+      <div class="px-manual-body">
+
+        <p>
+          The Releases feature lets you browse all tagged GitHub releases for a
+          repository and download their attached binary assets — APKs, installers,
+          AppImages, zip archives, and more.
+        </p>
+
+        <h3>Opening the Releases Panel</h3>
+        <ol>
+          <li>Open a repository detail page</li>
+          <li>Click the <strong style="color:var(--px-cyan)">RELEASES</strong> button in the hero panel</li>
+          <li>A modal slides open showing all available releases</li>
+        </ol>
+
+        <h3>Reading the Releases Table</h3>
+        <p>Each release row shows:</p>
+        <ul>
+          <li><strong>Release name / tag</strong> — e.g. <code>v2.1.0</code> or <code>stable</code></li>
+          <li><strong>Published date</strong> — when the release was tagged</li>
+          <li><strong>Assets</strong> — downloadable files with their names and sizes</li>
+          <li><strong>Platform badge</strong> — detected OS based on the filename</li>
+        </ul>
+
+        <h3>Platform Detection</h3>
+        <p>
+          GitStore automatically detects the target platform of each release asset
+          based on filename patterns:
+        </p>
+        <table class="px-step-table" aria-label="Platform detection patterns">
+          <thead>
+            <tr><th>Platform</th><th>File Patterns</th></tr>
+          </thead>
+          <tbody>
+            <tr><td style="color:#3ddc84">Android</td><td><code>.apk</code>, <code>-android</code></td></tr>
+            <tr><td style="color:#f5a623">Linux</td><td><code>.AppImage</code>, <code>.deb</code>, <code>.rpm</code>, <code>-linux</code>, <code>.tar.gz</code></td></tr>
+            <tr><td style="color:#00a8e8">Windows</td><td><code>.exe</code>, <code>.msi</code>, <code>-windows</code>, <code>-win</code>, <code>-setup</code></td></tr>
+            <tr><td style="color:#b0b0b0">macOS</td><td><code>.dmg</code>, <code>.pkg</code>, <code>-macos</code>, <code>-mac</code>, <code>-darwin</code></td></tr>
+            <tr><td style="color:var(--px-purple)">Source</td><td><code>.zip</code>, <code>.tar.gz</code> (without OS keyword)</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Downloading an Asset</h3>
+        <p>
+          Click the asset filename in the releases table. Your browser will download
+          the file directly from GitHub's CDN. GitStore does not proxy or cache any files.
+        </p>
+
+        <div class="px-manual-box warn">
+          <span class="px-manual-box-label">IMPORTANT</span>
+          Always verify the integrity of downloaded software. GitStore displays
+          release assets as-is from GitHub. Check the repository's README or
+          release notes for SHA checksums or signature verification instructions.
+        </div>
+
+        <h3>What If There Are No Releases?</h3>
+        <p>
+          Many repositories do not publish formal releases. In that case, the
+          RELEASES button may be absent or the modal will show "No releases found."
+          You can still visit the repository on GitHub directly by clicking
+          <strong>View on GitHub</strong> in the hero panel.
+        </p>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         8. PLATFORM FILTERING
+         ============================================================ -->
+    <section class="px-manual-section" id="platform-filtering" aria-labelledby="platform-title">
+      <h2 class="px-manual-section-title" id="platform-title">Platform Filtering</h2>
+      <div class="px-manual-body">
+
+        <p>
+          Platform filtering helps you narrow results to repositories that target
+          a specific operating system — Android, Linux, Windows, or macOS.
+        </p>
+
+        <h3>How It Works</h3>
+        <p>
+          Platform detection uses two signals:
+        </p>
+        <ol>
+          <li>
+            <strong>GitHub topics</strong> — if a repo is tagged with <code>android</code>,
+            <code>linux</code>, <code>windows</code>, or <code>macos</code>, it receives
+            the corresponding badge.
+          </li>
+          <li>
+            <strong>Release asset filenames</strong> — file extensions and naming patterns
+            (e.g. <code>.apk</code> for Android, <code>.AppImage</code> for Linux)
+            are used on the detail page to label each download.
+          </li>
+        </ol>
+
+        <h3>Using Platform Filters</h3>
+        <p>
+          In the <strong>Advanced Search Builder</strong>, select a platform from the
+          Platform dropdown. This appends a topic filter to your query so GitHub only
+          returns repositories tagged with that platform's topic.
+        </p>
+
+        <div class="px-manual-box info">
+          <span class="px-manual-box-label">INFO</span>
+          Platform filtering is approximate — it depends on repo owners having
+          correctly tagged their projects. Some cross-platform apps may not appear
+          under a specific platform filter even if they support it.
+        </div>
+
+        <h3>Cross-Platform Apps</h3>
+        <p>
+          Many open-source projects (particularly Flutter, Electron, or Qt apps)
+          run on multiple platforms. These often appear with a
+          <span class="px-badge px-badge-web" style="font-size:7px">CROSS</span>
+          badge instead of a specific platform badge.
+        </p>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         9. THEME TOGGLE
+         ============================================================ -->
+    <section class="px-manual-section" id="theme-toggle" aria-labelledby="theme-title">
+      <h2 class="px-manual-section-title" id="theme-title">Theme Toggle</h2>
+      <div class="px-manual-body">
+
+        <p>
+          GitStore supports both a <strong>dark mode</strong> (default) and
+          a <strong>light mode</strong>. The dark theme uses the deep
+          <code>#08080f</code> background with neon green accents. The light theme
+          switches to a clean white/off-white background with muted versions of the
+          same neon palette.
+        </p>
+
+        <h3>Switching Themes</h3>
+        <ol>
+          <li>Look for the <strong>☀/🌙</strong> toggle button in the top-right of the navbar</li>
+          <li>Click it to switch between dark and light mode</li>
+          <li>Your preference is automatically saved in <code>localStorage</code></li>
+          <li>The next time you open GitStore, it will load with your saved theme</li>
+        </ol>
+
+        <div class="px-manual-box tip">
+          <span class="px-manual-box-label">TIP</span>
+          The theme applies immediately and persists across sessions and page reloads.
+          Clearing browser storage will reset the theme to dark mode (the default).
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         10. RATE LIMITS
+         ============================================================ -->
+    <section class="px-manual-section" id="rate-limits" aria-labelledby="rate-title">
+      <h2 class="px-manual-section-title" id="rate-title">Rate Limits</h2>
+      <div class="px-manual-body">
+
+        <p>
+          GitStore uses GitHub's <strong>unauthenticated REST API</strong>. GitHub
+          limits unauthenticated API requests to <strong>60 requests per hour
+          per IP address</strong>.
+        </p>
+
+        <h3>What Counts as a Request?</h3>
+        <ul>
+          <li>Each search (basic or advanced) uses 1 request</li>
+          <li>Loading a repository detail page uses 2–3 requests (metadata, README, releases)</li>
+          <li>The home page carousel and section grid use 1–2 requests on load</li>
+        </ul>
+
+        <h3>How to Know You've Hit the Limit</h3>
+        <p>
+          When the rate limit is reached, GitStore displays an error message in place
+          of search results. Common messages include:
+        </p>
+        <ul>
+          <li>"API rate limit exceeded"</li>
+          <li>"403 Forbidden" from the GitHub API</li>
+          <li>Empty results where there should be data</li>
+        </ul>
+
+        <h3>What to Do</h3>
+        <ul>
+          <li>
+            <strong>Wait</strong> — rate limits reset automatically every hour.
+            The GitHub API returns a <code>X-RateLimit-Reset</code> timestamp
+            telling you exactly when your limit resets.
+          </li>
+          <li>
+            <strong>Switch network</strong> — the limit is per IP address,
+            so switching to a mobile data connection or VPN gives you a fresh quota.
+          </li>
+        </ul>
+
+        <div class="px-manual-box warn">
+          <span class="px-manual-box-label">IMPORTANT</span>
+          If you are a developer running GitStore locally or testing extensively,
+          GitHub offers authenticated API access with a much higher limit
+          (5,000 requests/hour). Check the
+          <a href="https://docs.github.com/en/rest/overview/resources-in-the-rest-api#rate-limiting" target="_blank" rel="noopener noreferrer">GitHub rate limiting docs</a>
+          for details on setting up a personal access token.
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         11. KEYBOARD SHORTCUTS
+         ============================================================ -->
+    <section class="px-manual-section" id="shortcuts" aria-labelledby="shortcuts-title">
+      <h2 class="px-manual-section-title" id="shortcuts-title">Keyboard Shortcuts</h2>
+      <div class="px-manual-body">
+
+        <table class="px-step-table" aria-label="Keyboard shortcuts">
+          <thead>
+            <tr><th>Shortcut</th><th>Action</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>Enter</code></td>
+              <td>Submit a search when the search bar is focused</td>
+            </tr>
+            <tr>
+              <td><code>Escape</code></td>
+              <td>Close the Advanced Search modal or Releases modal</td>
+            </tr>
+            <tr>
+              <td><code>Tab</code></td>
+              <td>Navigate between focusable elements (full keyboard navigation)</td>
+            </tr>
+            <tr>
+              <td><code>Space / Enter</code></td>
+              <td>Activate buttons and links when focused</td>
+            </tr>
+            <tr>
+              <td><code>Browser back</code></td>
+              <td>Return to the previous page (results or home)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="px-manual-box tip">
+          <span class="px-manual-box-label">TIP</span>
+          GitStore is fully keyboard-accessible. All interactive elements can be
+          reached with Tab and activated with Space or Enter.
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="px-divider" aria-hidden="true" />
+
+    <!-- ============================================================
+         12. FAQ
+         ============================================================ -->
+    <section class="px-manual-section" id="faq" aria-labelledby="faq-title">
+      <h2 class="px-manual-section-title" id="faq-title">Frequently Asked Questions</h2>
+      <div class="px-manual-body">
+
+        <h3>Why are some repos missing descriptions or READMEs?</h3>
+        <p>
+          Not all GitHub repositories include a description or a README file.
+          GitStore displays whatever is available. If a README is absent, the panel
+          will show a "No README available" message.
+        </p>
+
+        <h3>Why do some images in the README not load?</h3>
+        <p>
+          Images that use relative paths (e.g. <code>./assets/screenshot.png</code>)
+          are automatically rewritten to their absolute GitHub CDN URLs. However, images
+          hosted on third-party servers may fail to load due to CORS restrictions or
+          broken links in the repository.
+        </p>
+
+        <h3>Can I save or favourite repositories?</h3>
+        <p>
+          Not in the current version. GitStore is a discovery tool — to save a
+          repo, use GitHub's built-in star feature by clicking
+          <strong>View on GitHub</strong> on the detail page.
+        </p>
+
+        <h3>The carousel on the home page shows the same repos every time. Why?</h3>
+        <p>
+          The home page carousel is seeded with a curated list of featured repositories.
+          It does not change in real time. Use the search bar to discover new repos.
+        </p>
+
+        <h3>Can I search for a specific repository by name?</h3>
+        <p>
+          Yes — type the repository name (or part of it) in the search bar.
+          GitHub's search also matches repository names, not just topics.
+          For the most accurate result, use the format <code>owner/reponame</code>
+          (e.g. <code>videolan/vlc-android</code>).
+        </p>
+
+        <h3>Why are releases not showing even though I know the repo has them?</h3>
+        <p>
+          Releases are fetched via a separate GitHub API call. If the releases modal
+          shows "No releases found", either the repository uses tags but not GitHub
+          Releases, or the API call failed due to rate limiting. Try refreshing the
+          detail page after a few moments.
+        </p>
+
+        <h3>Does GitStore work offline?</h3>
+        <p>
+          No. GitStore fetches all data live from the GitHub API — it requires an
+          active internet connection. There is no caching layer beyond what your
+          browser provides naturally.
+        </p>
+
+        <h3>How do I report a bug or suggest a feature?</h3>
+        <p>
+          Visit the GitStore GitHub repository and open an issue. You can also
+          reach out via the contact information in the app footer.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- Back to top + CTA -->
+    <div style="margin-top:3rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;">
+      <a href="#manual-main" class="px-btn px-btn-green">↑ BACK TO TOP</a>
+      <a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer"
+         class="px-btn px-btn-cyan">▶ LAUNCH GITSTORE</a>
+      <a href="index.html" class="px-btn" style="color:var(--px-muted);border-color:var(--px-muted)">← BACK TO OVERVIEW</a>
+    </div>
+
+  </main>
+</div>
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer class="px-footer" role="contentinfo">
+  <div class="container">
+    <div class="px-footer-inner">
+      <div class="px-footer-brand" aria-label="GitStore">
+        GIT<span>STORE</span>
+      </div>
+      <ul class="px-footer-links" role="list">
+        <li><a href="https://gitstore.netlify.app/" target="_blank" rel="noopener noreferrer">Launch App</a></li>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+      <p class="px-footer-note">
+        Built with ♥ using the GitHub API &nbsp;·&nbsp;
+        Not affiliated with GitHub, Inc. or Microsoft
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
